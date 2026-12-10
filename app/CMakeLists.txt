@@ -23,6 +23,7 @@ target_sources_ifdef(CONFIG_ZVIEW_BENCH_MODE_DYNAMIC app PRIVATE
   src/dynamic/msgq.c
   src/dynamic/slab.c
   src/dynamic/timers.c
+  src/dynamic/oneshot.c
 )
 
 # Locate the git index for this repository and add it as a dependency of the

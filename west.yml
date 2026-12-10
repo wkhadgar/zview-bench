@@ -29,6 +29,10 @@ manifest:
     # ZView itself, so `west zview ...` works from this workspace.
     - name: zview
       remote: wkhadgar
-      revision: v0.28.1
+      revision: v0.32.0
       path: modules/tools/zview
       west-commands: scripts/west-commands.yml
+      import:
+        name-allowlist:
+          - zview-gui
+          - zview-mcp

@@ -1,0 +1,9 @@
+default = "zbook"
+
+[profile.zbook]
+build-dir = "build"
+runner = "pyocd"
+runner-target = "rp2350"
+frequency = "10M"
+period = 0
+usage-window = "16"
